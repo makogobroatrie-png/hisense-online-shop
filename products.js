@@ -4,9 +4,9 @@ const PRODUCTS = [
     category: "Television",
     price: 4500,
     hue: 210, 
-featured: true,
- description: "A mordern television for home entertainment.",
- image: "image/Smart television.png"
+    featured: true,
+    description: "A mordern television for home entertainment.",
+ image: "image/Smart Television.png"
 },
 {
     id: 2,
@@ -26,6 +26,7 @@ featured: true,
  featured: true,
   description: "A spaious refrigerator for food storage.",
   image: "image/Refrigerator.webp"
+  
 },
 { id: 4,
     name: "Double Door Fridge", 
@@ -40,8 +41,8 @@ featured: true,
      name: "Sound Bar", 
      category: "Audio", 
      price: 1500,
-    hue: 230,
- featured: true,
+      hue: 220,
+       featured: true,
   description:"A sound system for your entertainment setup.",
   image: "image/Sound bar.webp"
 },
@@ -63,14 +64,15 @@ image: "image/Wireless Speaker.png"
     hue: 220,
     featured: false,
     description:"A washing machine for household laundary.",
-    image: "image/Washing Machine.png"
+    image: "image/Washing machine.png"
+   
 },
 {
     id: 8,
     name: "Air conditioner",
     category:"Appliances",
     price: 2800,
-    hue: 195,
+    hue: 195 ,
     featured: false,
     description:"An Air conditioner for indoor comfort.",
     image: "image/Air Conditioner.png"
